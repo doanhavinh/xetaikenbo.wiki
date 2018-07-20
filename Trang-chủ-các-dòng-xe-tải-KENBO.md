@@ -1,0 +1,8 @@
+Lái **[xe tải kenbo Chiến Thắng](http://xetai.hdvn.vn/3-Gia-Xe-tai-KENBO-Chien-Thang)** trong điều kiện thời tiết xấu ảnh hưởng lớn tới sự an toàn cho người lái và các phương tiện khác. Điều kiện thời tiết xấu như mưa bão, gió giật mạnh... và khi trời nhiều sương, nồm ẩm do mưa phùn... cũng gây ảnh hưởng xấu cho người lái xe. Vậy khi trời nồm ẩm thì gây ảnh hưởng gì? Cách xử lý thường gặp là gì?
+Nếu là một tài xế  ô tô hay xe tải kenbo, ít nhất một lần bạn sẽ gặp thời tiết như vậy. Khi trời nồm ẩm, độ ẩm tăng cao khiến cho kính xe bị mờ, đọng sương, khiến người lái xe khó điều khiển phương tiện do tầm nhìn bị hạn chế. Khi gặp vấn đề đó bạn không thể đang đi lại dừng xe lấy khăn ra lau được vì việc đó chỉ làm mất thời gian của bạn mà nó chỉ mang tính tạm thời. Nếu tất cả mọi người đều làm vậy thì gây ra tắc nghẽn giao thông, cản trở việc đi lại của nhiều phương tiện khác như xe máy.
+
+Có thể bạn chưa biết nhưng trên xe của bạn có các hệ thống, thiết bị hữu ích giúp giải quyết kính bị mờ một cách dễ dàng nhanh chóng mà bạn nên tận dụng nó:
++ Hệ thống sấy kính.
++ Sử dụng hệ thống điều hòa. Sử dụng điều hòa tại mức nhiệt thấp và chế độ đường gió hợp lý, lựa chọn chế độ hướng lên kính chắn gió. Chú ý không để điều hòa quá nóng hoặc quá lạnh.
++ Cân bằng nhiệt độ trong và ngoài xe. Mở hé cửa ở hai bên hoặc sử dụng hệ thống quạt gió với chế độ lấy gió ngoài.
+Trên đây là một số cách xử lý mà người lái xe tải kenbo Chiến Thắng có thể tham khảo. Đây sẽ là những thông tin cần thiết cho bạn.
