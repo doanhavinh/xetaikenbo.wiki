@@ -1,1 +1,2 @@
-Welcome to the xetaikenbo wiki!
+Chiến Thắng Auto đã giới thiệu tới quý khách hàng trên cả nước mẫu xe tải nhỏ hoàn toàn mới, với tải trọng dưới 1000kg với đủ các loại thùng.Đây là dòng xe tải nhẹ giá rẻ nhưng  chất lượng cực kỳ đảm bảo mà Chiến Thắng Auto tung ra để đáp ứng nhu cầu xe tải nhỏ, nhẹ của khách hàng đang ngày một tăng.<br>
+![xe tải kenbo chiến thắng](http://xetai.hdvn.vn/uploads/images/xe-tai-kenbo-chien-thang-2.jpg)
